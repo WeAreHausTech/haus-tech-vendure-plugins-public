@@ -2,7 +2,6 @@
 
 @.haus-workflow/WORKFLOW.md
 @.haus-workflow/workflow-config.md
-@docs/decisions/README.md
 
 - adr-decisions: not for trivial edits with no architectural consequence.
 - issue-authoring: not for work already approved and planned, that belongs in the plan.
