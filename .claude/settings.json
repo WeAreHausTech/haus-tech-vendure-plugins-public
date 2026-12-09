@@ -178,7 +178,6 @@
       "Bash(haus guard file-access:*)",
       "Bash(haus guard bash:*)",
       "Bash(haus guard auto-merge:*)",
-      "Bash(haus deploy freeze:*)",
       "Bash(haus deploy status:*)",
       "Bash(haus decisions check:*)",
       "Bash(haus decisions suggest:*)",
@@ -320,7 +319,6 @@
       "Bash(gh search issues:*)",
       "mcp__ccd_pr__set_auto_merge",
       "Bash(haus guard auto-merge:*)",
-      "Bash(haus deploy freeze:*)",
       "Bash(haus deploy status:*)",
       "Bash(haus pr wait:*)",
       "Bash(gh pr update-branch:*)"
